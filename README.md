@@ -1,6 +1,6 @@
-# Theelucy Portfolio
+# Kateko Nkhensani Lucy Mgabe Portfolio
 
-A responsive personal portfolio for showcasing software development work, cloud projects, and technical skills.
+A responsive portfolio covering the projects, skills, education, and experience in Kateko's CV. Project artwork is illustrative unless sourced from a linked repository. Repository links marked private require GitHub access.
 
 ## Preview locally
 

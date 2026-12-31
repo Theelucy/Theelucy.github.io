@@ -3,26 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#090a0c" />
-    <meta name="description" content="Theelucy's software development portfolio." />
-    <title>Theelucy | Software Developer</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23090a0c' stroke='%23c8ff62' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-size='28' fill='%23c8ff62'%3ET%3C/text%3E%3C/svg%3E" />
+    <meta name="theme-color" content="#080b12" />
+    <meta name="description" content="Portfolio of Kateko Nkhensani Lucy Mgabe, an ICT applications developer working across software, cloud, and data." />
+    <title>Kateko Nkhensani Lucy Mgabe | Applications Developer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080b12'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='34' fill='%23c9a84c'%3EK%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="noise" aria-hidden="true"></div>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
     <header class="nav-wrap">
       <nav class="nav" aria-label="Main navigation">
-        <a class="brand" href="#top" aria-label="Theelucy home">
-          <span class="brand-mark">T</span>
-          <span>Theelucy</span>
+        <a class="brand" href="#top" aria-label="Kateko Mgabe home">
+          <span class="brand-mark">K</span>
+          <span>Kateko Mgabe</span>
         </a>
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
           <span></span><span></span>
         </button>
         <div class="nav-links" id="nav-links">
-          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
           <a href="https://github.com/Theelucy" target="_blank" rel="noreferrer">GitHub ↗</a>
         </div>
       </nav>
@@ -31,40 +37,41 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="status-dot"></span> Open to opportunities</p>
-          <h1 id="hero-title">Building practical<br /><em>digital solutions.</em></h1>
-          <p class="hero-lede">
-            Software developer creating full-stack applications, cloud-powered systems,
-            and secure, user-focused experiences.
-          </p>
+          <p class="hero-eyebrow">Available for opportunities</p>
+          <h1 class="hero-name" id="hero-title">Kateko Nkhensani Lucy <span>Mgabe</span></h1>
+          <p class="hero-title">ICT Applications Developer</p>
+          <p class="hero-bio">Applications development professional with hands-on experience in software development, application integration, cloud technologies, and data. I enjoy building practical digital solutions and working with people to solve real problems.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
-            <a class="button button-ghost" href="https://github.com/Theelucy" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a>
+            <a class="btn-primary" href="#contact">Get in touch</a>
+            <a class="btn-outline" href="#projects">View projects</a>
           </div>
         </div>
-        <div class="hero-art" aria-label="Developer technology visualization">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-          <div class="code-card">
-            <div class="code-card-head">
-              <span class="window-dot red"></span>
-              <span class="window-dot amber"></span>
-              <span class="window-dot green"></span>
-              <span class="code-file">portfolio.ts</span>
+        <div class="carousel-wrap">
+          <div class="carousel" id="carousel" role="region" aria-roledescription="carousel" aria-label="Featured project artwork" tabindex="0">
+            <div class="carousel-card active">
+              <img src="https://raw.githubusercontent.com/Theelucy/APDS-GROUP-PROJECT/main/src/assets/banner.jpeg" alt="SecureSwift project artwork" />
             </div>
-            <pre><code><span class="code-purple">const</span> developer = {
-  name: <span class="code-green">'Theelucy'</span>,
-  focus: [
-    <span class="code-green">'Full-stack'</span>,
-    <span class="code-green">'Cloud'</span>,
-    <span class="code-green">'Security'</span>
-  ],
-  status: <span class="code-green">'Building'</span>
-};</code></pre>
+            <div class="carousel-card">
+              <div class="showcase-art showcase-agri" role="img" aria-label="Illustrative AgriStream project preview">
+                <span>AGRI / LIVE DATA</span><div class="showcase-panel"><b>AgriStream</b><i></i><i></i><div><i></i><i></i><i></i></div></div>
+              </div>
+            </div>
+            <div class="carousel-card">
+              <div class="showcase-art showcase-civic" role="img" aria-label="Illustrative Municipal Services project preview">
+                <span>CITY / SERVICES</span><div class="showcase-panel"><b>Municipal Services</b><i></i><i></i><div><i></i><i></i><i></i></div></div>
+              </div>
+            </div>
+            <div class="carousel-frame" aria-hidden="true"></div>
+            <div class="carousel-label">
+              <div class="carousel-caption" id="carousel-caption">SecureSwift</div>
+              <div class="carousel-counter" id="carousel-counter">01 / 03</div>
+            </div>
+            <div class="carousel-nav" id="carousel-nav" aria-label="Choose featured project"></div>
+            <div class="carousel-controls">
+              <button type="button" id="carousel-prev" aria-label="Previous featured project">←</button>
+              <button type="button" id="carousel-next" aria-label="Next featured project">→</button>
+            </div>
           </div>
-          <div class="floating-chip chip-csharp">C#</div>
-          <div class="floating-chip chip-cloud">Azure</div>
-          <div class="floating-chip chip-js">JS</div>
         </div>
       </section>
 
@@ -78,123 +85,121 @@
         </div>
       </section>
 
-      <section class="section work-section" id="work">
+      <section class="section work-section projects" id="projects">
         <div class="section-heading">
           <div>
-            <p class="section-kicker">01 / Selected work</p>
-            <h2>Projects with purpose.</h2>
+            <p class="section-kicker">01 / Project archive</p>
+            <h2>Ideas made real.</h2>
           </div>
-          <p class="section-intro">A selection of applications covering cloud architecture, security, and everyday problem-solving.</p>
+          <p class="section-intro">All 13 projects listed in my CV, alongside two additional projects from GitHub. Some repositories are private; links are marked accordingly.</p>
         </div>
 
-        <div class="project-grid">
-          <article class="project-card project-featured">
-            <div class="project-top">
-              <span class="project-number">01</span>
-              <a href="https://github.com/Theelucy/APDS-GROUP-PROJECT" target="_blank" rel="noreferrer" aria-label="Open SecureSwift repository">↗</a>
-            </div>
-            <div class="project-preview secure-preview">
-              <div class="preview-window">
-                <div class="preview-bar"><i></i><i></i><i></i></div>
-                <div class="secure-ui">
-                  <div class="secure-logo">S</div>
-                  <div>
-                    <span>SecureSwift</span>
-                    <small>International Payments Portal</small>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <p class="project-type">Full-stack · Security</p>
-              <h3>SecureSwift</h3>
-              <p>A MERN international payments portal with JWT authentication, role-based access control, secure password hashing, and DevSecOps safeguards.</p>
-              <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>JWT</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-number">02</span>
-              <a href="https://github.com/Theelucy/10536223_CLDV7112_Project1" target="_blank" rel="noreferrer" aria-label="Open ABC Retail repository">↗</a>
-            </div>
-            <div class="project-preview azure-preview">
-              <div class="cloud-stack">
-                <span>Blob</span><span>Table</span><span>Queue</span><span>File</span>
-              </div>
-            </div>
-            <div class="project-info">
-              <p class="project-type">Cloud application · Azure</p>
-              <h3>ABC Retail Cloud Migration</h3>
-              <p>An ASP.NET Core MVC application integrating Azure Blob, Table, Queue, and File storage services for a retail workflow.</p>
-              <div class="tags"><span>C#</span><span>ASP.NET MVC</span><span>Azure</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-number">03</span>
-              <a href="https://github.com/Theelucy/ST10536223_CLDV7112_Practicum" target="_blank" rel="noreferrer" aria-label="Open AgriStream repository">↗</a>
-            </div>
-            <div class="project-preview agri-preview">
-              <div class="agri-grid"><i></i><i></i><i></i><i></i></div>
-            </div>
-            <div class="project-info">
-              <p class="project-type">Web platform · Data</p>
-              <h3>AgriStream</h3>
-              <p>A practical .NET solution combining MVC, functions, and data projects for a connected agricultural workflow.</p>
-              <div class="tags"><span>C#</span><span>.NET</span><span>SQL</span></div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-number">04</span>
-              <a href="https://github.com/Theelucy/ST10536223_MunicipalServicesApp" target="_blank" rel="noreferrer" aria-label="Open Municipal Services repository">↗</a>
-            </div>
-            <div class="project-preview civic-preview">
-              <div class="civic-card"><span>M</span><div><i></i><i></i></div></div>
-            </div>
-            <div class="project-info">
-              <p class="project-type">Desktop application · Civic tech</p>
-              <h3>Municipal Services</h3>
-              <p>A municipal service application designed to make community issues and local services easier to manage.</p>
-              <div class="tags"><span>C#</span><span>.NET</span><span>Desktop</span></div>
-            </div>
-          </article>
-        </div>
+        <p class="artwork-note">Project visuals are illustrative previews, not screenshots of the finished applications.</p>
+        <div class="project-grid" id="project-grid"></div>
       </section>
 
-      <section class="section about-section" id="about">
+      <section class="section about-section about" id="about">
         <div class="about-grid">
           <div>
-            <p class="section-kicker">02 / About</p>
-            <h2>Curious by nature.<br /><em>Practical by design.</em></h2>
+            <p class="section-kicker">02 / Profile</p>
+            <h2>People-focused.<br /><em>Tech-driven.</em></h2>
           </div>
           <div class="about-copy">
-            <p>I enjoy turning complex requirements into clear, maintainable software. My work spans C#, ASP.NET, JavaScript, React, SQL, and Microsoft Azure.</p>
-            <p>I’m especially interested in solutions that improve access, strengthen security, and solve real-world problems.</p>
+            <p>I’m an ICT Applications Development professional with experience across software development, application integration, testing, SQL, cloud technologies, and technical problem-solving.</p>
+            <p>My background also includes student mentorship, peer education, customer service, and event promotion. I value clear communication, teamwork, and building solutions around people’s needs.</p>
+            <p>I have also won multiple hackathons, combining collaborative problem-solving with a focus on useful digital solutions.</p>
             <div class="stats">
-              <div><strong>10+</strong><span>Public repositories</span></div>
-              <div><strong>6+</strong><span>Core technologies</span></div>
-              <div><strong>Always</strong><span>Learning</span></div>
+              <div><strong>13</strong><span>CV-listed projects</span></div>
+              <div><strong>10</strong><span>Public repositories</span></div>
+              <div><strong>2027</strong><span>Advanced diploma target</span></div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="contact-section">
-        <p class="section-kicker">03 / Connect</p>
-        <h2>Let’s build something<br /><em>worth sharing.</em></h2>
-        <a class="contact-link" href="https://github.com/Theelucy" target="_blank" rel="noreferrer">
-          github.com/Theelucy <span>↗</span>
-        </a>
+      <section class="section experience-section experience" id="experience">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">03 / Career</p>
+            <h2>Learning by doing.</h2>
+          </div>
+        </div>
+        <div class="resume-grid">
+          <div>
+            <h3 class="resume-heading">Experience</h3>
+            <article class="resume-item">
+              <p class="resume-date">APR 2026 — MAR 2027</p>
+              <h4>AI Software Developer · CodeHer Learnership</h4>
+              <p>Investec, Sandton</p>
+              <span>Software development, integrations, testing, Azure, SQL, CI/CD, monitoring, and troubleshooting.</span>
+            </article>
+            <article class="resume-item">
+              <p class="resume-date">APR 2024 — NOV 2025</p>
+              <h4>FASSET Buddy · CTLPD</h4>
+              <p>Sol Plaatje University</p>
+              <span>Supported first-year ICT students with coursework, study strategies, and the transition to university.</span>
+            </article>
+            <article class="resume-item">
+              <p class="resume-date">FEB 2025 — MAR 2025</p>
+              <h4>SPU Promoter · Varsity Shield</h4>
+              <p>Sol Plaatje University</p>
+              <span>Student engagement, event promotion, and game-day coordination.</span>
+            </article>
+            <article class="resume-item">
+              <p class="resume-date">JAN 2025 — NOV 2025</p>
+              <h4>Peer Educator</h4>
+              <p>Sol Plaatje University</p>
+              <span>Promoted student health and wellbeing through peer education, awareness campaigns, and campus outreach.</span>
+            </article>
+            <article class="resume-item">
+              <p class="resume-date">JAN 2024 — NOV 2024</p>
+              <h4>Peer Mentor</h4>
+              <p>Sol Plaatje University</p>
+              <span>Helped first-year students adjust to university, strengthen study habits, and build academic confidence.</span>
+            </article>
+            <article class="resume-item">
+              <p class="resume-date">NOV 2022 — DEC 2022</p>
+              <h4>Sales Agent</h4>
+              <p>Mr Price, Birch Acres</p>
+              <span>Customer support, merchandising, and store operations.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <p class="section-eyebrow">Expertise</p>
+        <h2 class="section-title">Skills &amp; <em>Technologies</em></h2>
+        <div class="skills-grid">
+          <article class="skill-group"><h3 class="skill-group-title">Languages &amp; Web</h3><div class="skill-tags"><span>C# · .NET</span><span>Java</span><span>JavaScript · TypeScript</span><span>HTML · CSS</span><span>Python · PHP</span></div></article>
+          <article class="skill-group"><h3 class="skill-group-title">Applications &amp; Cloud</h3><div class="skill-tags"><span>React · Node.js</span><span>ASP.NET · Django</span><span>REST APIs</span><span>Microsoft Azure</span><span>Azure DevOps · CI/CD</span></div></article>
+          <article class="skill-group"><h3 class="skill-group-title">Data &amp; Tools</h3><div class="skill-tags"><span>SQL · Power BI</span><span>MongoDB</span><span>Android Studio · Flutter</span><span>Git</span><span>Cisco Packet Tracer</span><span>Microsoft Office</span></div></article>
+        </div>
+      </section>
+
+      <section class="section education" id="education">
+        <p class="section-eyebrow">04 / Background</p>
+        <h2 class="section-title">Education &amp; <em>Development</em></h2>
+        <div class="edu-grid">
+          <article class="edu-card"><p class="edu-year">EXPECTED MAY 2027</p><h3 class="edu-degree">Advanced Diploma in Application Development</h3><p class="edu-institution">Rosebank International</p></article>
+          <article class="edu-card"><p class="edu-year">DIPLOMA</p><h3 class="edu-degree">Diploma in ICT · Applications Development</h3><p class="edu-institution">Sol Plaatje University</p></article>
+          <article class="edu-card"><p class="edu-year">2021</p><h3 class="edu-degree">National Senior Certificate</h3><p class="edu-institution">Elite College</p></article>
+        </div>
+      </section>
+
+      <section class="contact-section contact" id="contact">
+        <div class="contact-inner">
+          <p class="section-eyebrow">Let’s Connect</p>
+          <h2 class="section-title">Start a <em>conversation</em></h2>
+          <p class="contact-copy">Have a project in mind or want to connect? Reach out through my GitHub profile.</p>
+          <a class="contact-link" href="https://github.com/Theelucy" target="_blank" rel="noreferrer">github.com/Theelucy ↗</a>
+        </div>
       </section>
     </main>
 
     <footer>
-      <a class="brand" href="#top"><span class="brand-mark">T</span><span>Theelucy</span></a>
-      <p>© <span id="year"></span> Theelucy</p>
+      <a class="brand" href="#top"><span class="brand-mark">KM.</span><span>Kateko Mgabe</span></a>
+      <p>© <span id="year"></span> Kateko Nkhensani Lucy Mgabe</p>
     </footer>
 
     <script src="script.js"></script>
