@@ -72,10 +72,10 @@ const projects = [
     icon: "Ed",
   },
   {
-    title: "GBVF Tracking App",
+    title: "Qhawelami",
     year: "2025",
-    category: "Mobile application · Personal safety",
-    description: "A tracking app with camera functions and live location features.",
+    category: "GBVF tracking app",
+    description: "A GBVF tracking app with camera functions and live location tracking.",
     technologies: ["Android Studio", "Java", "SQL", "Django"],
     repo: "https://github.com/Theelucy/Qhawelami",
     privateRepo: true,
