@@ -2,6 +2,10 @@
 
 A responsive portfolio covering the projects, skills, education, and experience in Kateko's CV. Project artwork is illustrative unless sourced from a linked repository. Repository links marked private require GitHub access.
 
+## Portfolio preview
+
+![Kateko Mgabe portfolio preview](assets/portfolio-home.png)
+
 ## Preview locally
 
 Open `index.html` directly in a browser, or run:
