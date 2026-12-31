@@ -265,7 +265,14 @@ function createProjectCard(project, index) {
     image.className = "project-photo";
     image.src = project.image;
     image.alt = project.imageAlt || `Screenshot of the ${project.title} project homepage`;
-    image.loading = "lazy";
+    image.loading = "eager";
+    image.decoding = "async";
+    image.addEventListener("error", () => {
+      if (!image.src.endsWith("/assets/portfolio-home.png")) {
+        image.src = "assets/portfolio-home.png";
+        image.alt = `Portfolio preview for ${project.title}`;
+      }
+    });
     art.append(image);
   } else {
     const label = document.createElement("span");
