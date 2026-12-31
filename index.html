@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090a0c" />
+    <meta name="description" content="Theelucy's software development portfolio." />
+    <title>Theelucy | Software Developer</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23090a0c' stroke='%23c8ff62' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-size='28' fill='%23c8ff62'%3ET%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Theelucy home">
+          <span class="brand-mark">T</span>
+          <span>Theelucy</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="https://github.com/Theelucy" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Open to opportunities</p>
+          <h1 id="hero-title">Building practical<br /><em>digital solutions.</em></h1>
+          <p class="hero-lede">
+            Software developer creating full-stack applications, cloud-powered systems,
+            and secure, user-focused experiences.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+            <a class="button button-ghost" href="https://github.com/Theelucy" target="_blank" rel="noreferrer">View GitHub <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Developer technology visualization">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="code-card">
+            <div class="code-card-head">
+              <span class="window-dot red"></span>
+              <span class="window-dot amber"></span>
+              <span class="window-dot green"></span>
+              <span class="code-file">portfolio.ts</span>
+            </div>
+            <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">'Theelucy'</span>,
+  focus: [
+    <span class="code-green">'Full-stack'</span>,
+    <span class="code-green">'Cloud'</span>,
+    <span class="code-green">'Security'</span>
+  ],
+  status: <span class="code-green">'Building'</span>
+};</code></pre>
+          </div>
+          <div class="floating-chip chip-csharp">C#</div>
+          <div class="floating-chip chip-cloud">Azure</div>
+          <div class="floating-chip chip-js">JS</div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Skills">
+        <div class="ticker-track">
+          <span>C#</span><b>•</b><span>ASP.NET</span><b>•</b><span>JavaScript</span><b>•</b>
+          <span>React</span><b>•</b><span>Azure</span><b>•</b><span>Node.js</span><b>•</b>
+          <span>SQL</span><b>•</b><span>Git</span><b>•</b><span>C#</span><b>•</b>
+          <span>ASP.NET</span><b>•</b><span>JavaScript</span><b>•</b><span>React</span><b>•</b>
+          <span>Azure</span><b>•</b><span>Node.js</span><b>•</b><span>SQL</span><b>•</b><span>Git</span>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">01 / Selected work</p>
+            <h2>Projects with purpose.</h2>
+          </div>
+          <p class="section-intro">A selection of applications covering cloud architecture, security, and everyday problem-solving.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <a href="https://github.com/Theelucy/APDS-GROUP-PROJECT" target="_blank" rel="noreferrer" aria-label="Open SecureSwift repository">↗</a>
+            </div>
+            <div class="project-preview secure-preview">
+              <div class="preview-window">
+                <div class="preview-bar"><i></i><i></i><i></i></div>
+                <div class="secure-ui">
+                  <div class="secure-logo">S</div>
+                  <div>
+                    <span>SecureSwift</span>
+                    <small>International Payments Portal</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Full-stack · Security</p>
+              <h3>SecureSwift</h3>
+              <p>A MERN international payments portal with JWT authentication, role-based access control, secure password hashing, and DevSecOps safeguards.</p>
+              <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>JWT</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <a href="https://github.com/Theelucy/10536223_CLDV7112_Project1" target="_blank" rel="noreferrer" aria-label="Open ABC Retail repository">↗</a>
+            </div>
+            <div class="project-preview azure-preview">
+              <div class="cloud-stack">
+                <span>Blob</span><span>Table</span><span>Queue</span><span>File</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Cloud application · Azure</p>
+              <h3>ABC Retail Cloud Migration</h3>
+              <p>An ASP.NET Core MVC application integrating Azure Blob, Table, Queue, and File storage services for a retail workflow.</p>
+              <div class="tags"><span>C#</span><span>ASP.NET MVC</span><span>Azure</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <a href="https://github.com/Theelucy/ST10536223_CLDV7112_Practicum" target="_blank" rel="noreferrer" aria-label="Open AgriStream repository">↗</a>
+            </div>
+            <div class="project-preview agri-preview">
+              <div class="agri-grid"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Web platform · Data</p>
+              <h3>AgriStream</h3>
+              <p>A practical .NET solution combining MVC, functions, and data projects for a connected agricultural workflow.</p>
+              <div class="tags"><span>C#</span><span>.NET</span><span>SQL</span></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">04</span>
+              <a href="https://github.com/Theelucy/ST10536223_MunicipalServicesApp" target="_blank" rel="noreferrer" aria-label="Open Municipal Services repository">↗</a>
+            </div>
+            <div class="project-preview civic-preview">
+              <div class="civic-card"><span>M</span><div><i></i><i></i></div></div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Desktop application · Civic tech</p>
+              <h3>Municipal Services</h3>
+              <p>A municipal service application designed to make community issues and local services easier to manage.</p>
+              <div class="tags"><span>C#</span><span>.NET</span><span>Desktop</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-grid">
+          <div>
+            <p class="section-kicker">02 / About</p>
+            <h2>Curious by nature.<br /><em>Practical by design.</em></h2>
+          </div>
+          <div class="about-copy">
+            <p>I enjoy turning complex requirements into clear, maintainable software. My work spans C#, ASP.NET, JavaScript, React, SQL, and Microsoft Azure.</p>
+            <p>I’m especially interested in solutions that improve access, strengthen security, and solve real-world problems.</p>
+            <div class="stats">
+              <div><strong>10+</strong><span>Public repositories</span></div>
+              <div><strong>6+</strong><span>Core technologies</span></div>
+              <div><strong>Always</strong><span>Learning</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <p class="section-kicker">03 / Connect</p>
+        <h2>Let’s build something<br /><em>worth sharing.</em></h2>
+        <a class="contact-link" href="https://github.com/Theelucy" target="_blank" rel="noreferrer">
+          github.com/Theelucy <span>↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><span class="brand-mark">T</span><span>Theelucy</span></a>
+      <p>© <span id="year"></span> Theelucy</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
