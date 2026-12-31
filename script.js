@@ -24,17 +24,7 @@ const projects = [
     repo: "https://github.com/Theelucy/10536223_CLDV7112_Project1",
     theme: "cloud",
     icon: "AZ",
-  },
-  {
-    title: "Website Development for Small Businesses",
-    year: "2023 — Current",
-    category: "Freelance · Web development",
-    description: "Website development for small businesses through freelance work and Guyz Technology.",
-    technologies: ["HTML", "CSS", "JavaScript", "Python", "PHP"],
-    repo: "https://github.com/Theelucy/ITBS",
-    privateRepo: true,
-    theme: "business",
-    icon: "www",
+    image: "assets/projects/abc-retail.png",
   },
   {
     title: "AgriStream IoT System",
@@ -45,6 +35,7 @@ const projects = [
     repo: "https://github.com/Theelucy/ST10536223_CLDV7112_Practicum",
     theme: "agri",
     icon: "A",
+    image: "assets/projects/agristream.png",
   },
   {
     title: "Municipal Services App",
@@ -55,6 +46,7 @@ const projects = [
     repo: "https://github.com/Theelucy/ST10536223_MunicipalServicesApp",
     theme: "civic",
     icon: "M",
+    image: "assets/projects/municipal-services.png",
   },
   {
     title: "Product Management Web App",
@@ -65,6 +57,7 @@ const projects = [
     repo: "https://github.com/Theelucy/10536223_CLDV7112_Project2",
     theme: "retail",
     icon: "01",
+    image: "assets/projects/product-management.png",
   },
   {
     title: "Student Wellness Website (Study Break Studio)",
@@ -88,6 +81,7 @@ const projects = [
     privateRepo: true,
     theme: "safety",
     icon: "Q",
+    image: "assets/projects/qhawelami.png",
   },
   {
     title: "TerraBloom",
@@ -135,6 +129,7 @@ const projects = [
     privateRepo: true,
     theme: "cafe",
     icon: "C",
+    image: "assets/projects/my-campus-cafe.png",
   },
   {
     title: "Academic & Wellbeing Balance App",
@@ -146,6 +141,7 @@ const projects = [
     privateRepo: true,
     theme: "wellness",
     icon: "心",
+    image: "assets/projects/academic-wellbeing.png",
   },
   {
     title: "StudentSavers",
