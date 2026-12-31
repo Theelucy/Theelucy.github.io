@@ -12,7 +12,7 @@ const projects = [
     repo: "https://github.com/Theelucy/APDS-GROUP-PROJECT",
     theme: "security",
     icon: "S",
-    image: "https://raw.githubusercontent.com/Theelucy/APDS-GROUP-PROJECT/main/src/assets/banner.jpeg",
+    image: "assets/projects/secureswift.jpeg",
     imageAlt: "SecureSwift project banner artwork",
   },
   {
